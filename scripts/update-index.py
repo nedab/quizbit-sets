@@ -10,7 +10,7 @@ def qr_count(text: str) -> int:
     return 1 if hexlen <= CHUNK_HEX + 32 else -(-hexlen // CHUNK_HEX)
 
 sets = []
-for path in sorted(glob.glob("sets/*.csv")):
+for path in sorted(glob.glob("sets/**/*.csv", recursive=True)):
     with open(path, encoding="utf-8") as f:
         rows = list(csv.reader(f, delimiter=";"))
     questions = [r for r in rows[1:] if r and r[0].strip()]

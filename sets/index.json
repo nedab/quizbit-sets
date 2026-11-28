@@ -3,5 +3,126 @@
   "setsRepo": "https://github.com/nedab/quizbit-sets",
   "rawBase": "https://raw.githubusercontent.com/nedab/quizbit-sets/main/",
   "note": "Each set = 10 questions, CSV. qr = QR codes needed for offline transfer (QuizBit LZQ protocol).",
-  "sets": []
+  "sets": [
+    {
+      "file": "sets/allgemein/de-allgemeinwissen.csv",
+      "category": "allgemein",
+      "name": "Deutsch: Allgemeinwissen",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/geografie/de-geografie.csv",
+      "category": "geografie",
+      "name": "Deutsch: Geografie",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/geschichte/de-geschichte.csv",
+      "category": "geschichte",
+      "name": "Deutsch: Geschichte",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/mathe/de-mathe.csv",
+      "category": "mathe",
+      "name": "Deutsch: Mathe",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/natur/de-natur.csv",
+      "category": "natur",
+      "name": "Deutsch: Naturwissenschaften",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/alltag/en-alltag.csv",
+      "category": "alltag",
+      "name": "English: Everyday Phrases",
+      "lang": "en",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/sprachen/en-grammatik.csv",
+      "category": "sprachen",
+      "name": "English: Grammar Basics",
+      "lang": "en",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/sprachen/en-verben.csv",
+      "category": "sprachen",
+      "name": "English: Irregular Verbs",
+      "lang": "en",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/sprachen/en-landeskunde.csv",
+      "category": "sprachen",
+      "name": "English: UK & USA",
+      "lang": "en",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/sprachen/en-vokabeln.csv",
+      "category": "sprachen",
+      "name": "English: Vocabulary DE→EN",
+      "lang": "en",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/daz/uk-daz-essen.csv",
+      "category": "daz",
+      "name": "Українська: DaZ A1 – Їжа",
+      "lang": "uk",
+      "questions": 10,
+      "qr": 2
+    },
+    {
+      "file": "sets/daz/uk-daz-vitaannia.csv",
+      "category": "daz",
+      "name": "Українська: DaZ A1 – Вітання",
+      "lang": "uk",
+      "questions": 10,
+      "qr": 2
+    },
+    {
+      "file": "sets/daz/uk-daz-weg.csv",
+      "category": "daz",
+      "name": "Українська: DaZ A1 – Дорога",
+      "lang": "uk",
+      "questions": 10,
+      "qr": 2
+    },
+    {
+      "file": "sets/daz/uk-daz-einkaufen.csv",
+      "category": "daz",
+      "name": "Українська: DaZ A1 – Покупки",
+      "lang": "uk",
+      "questions": 10,
+      "qr": 2
+    },
+    {
+      "file": "sets/daz/uk-daz-schule.csv",
+      "category": "daz",
+      "name": "Українська: DaZ A1 – Школа",
+      "lang": "uk",
+      "questions": 10,
+      "qr": 2
+    }
+  ]
 }
