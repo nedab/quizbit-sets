@@ -1,0 +1,21 @@
+name: update-index
+on:
+  push:
+    branches: [main]
+    paths: ["sets/*.csv"]
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.x" }
+      - run: python3 scripts/update-index.py
+      - name: commit index.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sets/index.json
+          git diff --quiet || git commit -m "chore: regenerate sets/index.json [skip ci]"
+          git push
