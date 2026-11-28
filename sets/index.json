@@ -5,6 +5,14 @@
   "note": "Each set = 10 questions, CSV. qr = QR codes needed for offline transfer (QuizBit LZQ protocol).",
   "sets": [
     {
+      "file": "sets/chemie/de-stoechiometrie.csv",
+      "category": "chemie",
+      "name": "Chemie: Stöchiometrie",
+      "lang": "de",
+      "questions": 9,
+      "qr": 1
+    },
+    {
       "file": "sets/allgemein/de-allgemeinwissen.csv",
       "category": "allgemein",
       "name": "Deutsch: Allgemeinwissen",

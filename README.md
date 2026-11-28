@@ -15,6 +15,7 @@ Set;Thema;Frage;Opt1|Opt2|Opt3;Richtige Antwort
 
 - Trennzeichen `;`, Text in Anführungszeichen, Optionen mit `|` getrennt, Antwort = Text oder Nummer (1–3).
 - Mathe mit `$…$` (z. B. `$\frac{1}{2} \cdot 10$`), Mal-Zeichen ist `*`.
+- **Chemische Formeln** ebenso: `$H_2O$` wird als H₂O gerendert, `$CO_2$` als CO₂, Reaktionen mit `$\rightarrow$` (z. B. `$H_2 + Cl_2 \rightarrow 2 HCl$`).
 - Max. 3 Optionen pro Frage.
 
 ## Beitragen
