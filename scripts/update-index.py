@@ -15,8 +15,12 @@ for path in sorted(glob.glob("sets/*.csv")):
         rows = list(csv.reader(f, delimiter=";"))
     questions = [r for r in rows[1:] if r and r[0].strip()]
     text = open(path, encoding="utf-8").read()
+    rel = path.replace("\\", "/")
+    parts = rel.split("/")
+    category = parts[1] if len(parts) > 2 else "sonstiges"
     sets.append({
-        "file": path.replace("\\", "/"),
+        "file": rel,
+        "category": category,
         "name": rows[1][0] if len(rows) > 1 else path,
         "lang": os.path.basename(path)[:2],
         "questions": len(questions),
