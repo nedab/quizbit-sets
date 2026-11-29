@@ -2,7 +2,7 @@
   "app": "QuizBit",
   "setsRepo": "https://github.com/nedab/quizbit-sets",
   "rawBase": "https://raw.githubusercontent.com/nedab/quizbit-sets/main/",
-  "note": "Each set = 10 questions, CSV. qr = QR codes needed for offline transfer (QuizBit LZQ protocol).",
+  "note": "Each set = CSV, >=10 questions (more is better for the level system). qr = QR codes needed for offline transfer (QuizBit LZQ protocol).",
   "sets": [
     {
       "file": "sets/alltag/de-alltag-erste-hilfe.csv",
@@ -17,7 +17,7 @@
       "category": "amateurfunk",
       "name": "Amateurfunk Klasse E",
       "lang": "de",
-      "questions": 10,
+      "questions": 20,
       "qr": 2
     },
     {
@@ -25,7 +25,7 @@
       "category": "amateurfunk",
       "name": "Amateurfunk Klasse N",
       "lang": "de",
-      "questions": 10,
+      "questions": 20,
       "qr": 2
     },
     {

@@ -31,7 +31,7 @@ meta = {
     "app": "QuizBit",
     "setsRepo": "https://github.com/nedab/quizbit-sets",
     "rawBase": "https://raw.githubusercontent.com/nedab/quizbit-sets/main/",
-    "note": "Each set = 10 questions, CSV. qr = QR codes needed for offline transfer (QuizBit LZQ protocol).",
+    "note": "Each set = CSV, >=10 questions (more is better for the level system). qr = QR codes needed for offline transfer (QuizBit LZQ protocol).",
     "sets": sorted(sets, key=lambda e: (e["lang"], e["name"])),
 }
 with open("sets/index.json", "w", encoding="utf-8") as f:

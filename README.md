@@ -2,7 +2,7 @@
 
 Öffentliche Sammlung von Fragen-Sets für die Android-App **QuizBit** (GPL-3.0, https://github.com/nedab/quizbit).
 
-- Jedes Set ist eine **CSV-Datei** in `sets/` mit genau **10 Fragen**.
+- Jedes Set ist eine **CSV-Datei** in `sets/` – **mind. 10 Fragen, gerne 20–30** (Karteikasten-System lebt von größeren Sets; übers Repo sind auch mehrere QR-Codes kein Problem, die Anzahl steht im Index).
 - `sets/index.json` listet alle Sets – inkl. **Anzahl der QR-Codes**, die das Set für den Offline-Transfer (Handy zu Handy) braucht.
 - In der App: Menü → „🌐 Fragen-Sets online laden“ (nur nach deiner Zustimmung, lädt die Liste von GitHub).
 
