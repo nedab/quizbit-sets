@@ -45,6 +45,22 @@
       "qr": 2
     },
     {
+      "file": "sets/alltag/de-babysitting.csv",
+      "category": "alltag",
+      "name": "Babysitting für Neulinge",
+      "lang": "de",
+      "questions": 16,
+      "qr": 2
+    },
+    {
+      "file": "sets/hobbys/de-bienen-umwelt.csv",
+      "category": "hobbys",
+      "name": "Bienen & Umwelt",
+      "lang": "de",
+      "questions": 13,
+      "qr": 2
+    },
+    {
       "file": "sets/biologie/de-bio-zelle.csv",
       "category": "biologie",
       "name": "Biologie: Die Zelle",
@@ -93,11 +109,51 @@
       "qr": 1
     },
     {
+      "file": "sets/recht/de-dsgvo.csv",
+      "category": "recht",
+      "name": "DSGVO in Deutschland",
+      "lang": "de",
+      "questions": 16,
+      "qr": 3
+    },
+    {
+      "file": "sets/berufsschule/de-dachdecker.csv",
+      "category": "berufsschule",
+      "name": "Dachdecker:in",
+      "lang": "de",
+      "questions": 21,
+      "qr": 3
+    },
+    {
+      "file": "sets/natur/de-tiere-pflanzen.csv",
+      "category": "natur",
+      "name": "Einheimische Tiere & Pflanzen",
+      "lang": "de",
+      "questions": 16,
+      "qr": 2
+    },
+    {
+      "file": "sets/berufsschule/de-erzieherin.csv",
+      "category": "berufsschule",
+      "name": "Erzieherin / Erzieher",
+      "lang": "de",
+      "questions": 22,
+      "qr": 3
+    },
+    {
       "file": "sets/hobbys/de-fussball.csv",
       "category": "hobbys",
       "name": "Fußball",
       "lang": "de",
       "questions": 10,
+      "qr": 2
+    },
+    {
+      "file": "sets/hobbys/de-fussball-schiedsrichter.csv",
+      "category": "hobbys",
+      "name": "Fußball: Schiedsrichter & Regelkunde",
+      "lang": "de",
+      "questions": 16,
       "qr": 2
     },
     {
@@ -133,12 +189,52 @@
       "qr": 1
     },
     {
+      "file": "sets/berufsschule/de-garten-landschaftsbau.csv",
+      "category": "berufsschule",
+      "name": "Gärtner:in GaLaBau",
+      "lang": "de",
+      "questions": 22,
+      "qr": 3
+    },
+    {
+      "file": "sets/berufsschule/de-kfz-mechaniker.csv",
+      "category": "berufsschule",
+      "name": "Kfz-Mechatroniker:in",
+      "lang": "de",
+      "questions": 21,
+      "qr": 3
+    },
+    {
+      "file": "sets/berufsschule/de-koch.csv",
+      "category": "berufsschule",
+      "name": "Koch / Köchin",
+      "lang": "de",
+      "questions": 22,
+      "qr": 3
+    },
+    {
       "file": "sets/hobbys/de-kochen.csv",
       "category": "hobbys",
       "name": "Kochen & Backen",
       "lang": "de",
       "questions": 10,
       "qr": 1
+    },
+    {
+      "file": "sets/berufsschule/de-landmaschinenmechaniker.csv",
+      "category": "berufsschule",
+      "name": "Landmaschinenmechaniker",
+      "lang": "de",
+      "questions": 22,
+      "qr": 3
+    },
+    {
+      "file": "sets/informatik/de-linux.csv",
+      "category": "informatik",
+      "name": "Linux",
+      "lang": "de",
+      "questions": 15,
+      "qr": 2
     },
     {
       "file": "sets/mathe/de-mathe.csv",
@@ -205,6 +301,14 @@
       "qr": 1
     },
     {
+      "file": "sets/informatik/de-programmierung.csv",
+      "category": "informatik",
+      "name": "Programmierung: Grundlagen (alle Sprachen)",
+      "lang": "de",
+      "questions": 16,
+      "qr": 2
+    },
+    {
       "file": "sets/hobbys/de-reisen.csv",
       "category": "hobbys",
       "name": "Reisen",
@@ -218,6 +322,14 @@
       "name": "Videospiele",
       "lang": "de",
       "questions": 10,
+      "qr": 2
+    },
+    {
+      "file": "sets/berufsschule/de-zimmermann.csv",
+      "category": "berufsschule",
+      "name": "Zimmerer / Zimmerin",
+      "lang": "de",
+      "questions": 22,
       "qr": 2
     },
     {
