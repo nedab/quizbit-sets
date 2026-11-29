@@ -37,6 +37,14 @@
       "qr": 2
     },
     {
+      "file": "sets/hobbys/de-autos.csv",
+      "category": "hobbys",
+      "name": "Autos & Verkehr",
+      "lang": "de",
+      "questions": 10,
+      "qr": 2
+    },
+    {
       "file": "sets/biologie/de-bio-zelle.csv",
       "category": "biologie",
       "name": "Biologie: Die Zelle",
@@ -85,6 +93,14 @@
       "qr": 1
     },
     {
+      "file": "sets/hobbys/de-fussball.csv",
+      "category": "hobbys",
+      "name": "Fußball",
+      "lang": "de",
+      "questions": 10,
+      "qr": 2
+    },
+    {
       "file": "sets/geografie/de-geografie.csv",
       "category": "geografie",
       "name": "Geografie",
@@ -117,6 +133,14 @@
       "qr": 1
     },
     {
+      "file": "sets/hobbys/de-kochen.csv",
+      "category": "hobbys",
+      "name": "Kochen & Backen",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
       "file": "sets/mathe/de-mathe.csv",
       "category": "mathe",
       "name": "Mathe",
@@ -136,6 +160,14 @@
       "file": "sets/mathe/de-mathe-prozent.csv",
       "category": "mathe",
       "name": "Mathe: Prozentrechnung",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/hobbys/de-musik.csv",
+      "category": "hobbys",
+      "name": "Musik",
       "lang": "de",
       "questions": 10,
       "qr": 1
@@ -173,8 +205,24 @@
       "qr": 1
     },
     {
-      "file": "sets/sprachen/en-business.csv",
-      "category": "sprachen",
+      "file": "sets/hobbys/de-reisen.csv",
+      "category": "hobbys",
+      "name": "Reisen",
+      "lang": "de",
+      "questions": 10,
+      "qr": 2
+    },
+    {
+      "file": "sets/hobbys/de-videospiele.csv",
+      "category": "hobbys",
+      "name": "Videospiele",
+      "lang": "de",
+      "questions": 10,
+      "qr": 2
+    },
+    {
+      "file": "sets/sprachen/englisch/en-business.csv",
+      "category": "sprachen/englisch",
       "name": "Business",
       "lang": "en",
       "questions": 10,
@@ -189,72 +237,72 @@
       "qr": 1
     },
     {
-      "file": "sets/sprachen/en-grammatik.csv",
-      "category": "sprachen",
+      "file": "sets/sprachen/englisch/en-grammatik.csv",
+      "category": "sprachen/englisch",
       "name": "Grammar Basics",
       "lang": "en",
       "questions": 10,
       "qr": 1
     },
     {
-      "file": "sets/sprachen/en-verben.csv",
-      "category": "sprachen",
+      "file": "sets/sprachen/englisch/en-verben.csv",
+      "category": "sprachen/englisch",
       "name": "Irregular Verbs",
       "lang": "en",
       "questions": 10,
       "qr": 1
     },
     {
-      "file": "sets/sprachen/en-telefonieren.csv",
-      "category": "sprachen",
+      "file": "sets/sprachen/englisch/en-telefonieren.csv",
+      "category": "sprachen/englisch",
       "name": "Phone & Chat",
       "lang": "en",
       "questions": 10,
       "qr": 2
     },
     {
-      "file": "sets/sprachen/en-reisen.csv",
-      "category": "sprachen",
+      "file": "sets/sprachen/englisch/en-reisen.csv",
+      "category": "sprachen/englisch",
       "name": "Travel",
       "lang": "en",
       "questions": 10,
       "qr": 1
     },
     {
-      "file": "sets/sprachen/en-landeskunde.csv",
-      "category": "sprachen",
+      "file": "sets/sprachen/englisch/en-landeskunde.csv",
+      "category": "sprachen/englisch",
       "name": "UK & USA",
       "lang": "en",
       "questions": 10,
       "qr": 1
     },
     {
-      "file": "sets/sprachen/en-vokabeln.csv",
-      "category": "sprachen",
+      "file": "sets/sprachen/englisch/en-vokabeln.csv",
+      "category": "sprachen/englisch",
       "name": "Vocabulary DE→EN",
       "lang": "en",
       "questions": 10,
       "qr": 1
     },
     {
-      "file": "sets/sprachen/fr-alltag.csv",
-      "category": "sprachen",
+      "file": "sets/sprachen/franzoesisch/fr-alltag.csv",
+      "category": "sprachen/franzoesisch",
       "name": "Alltag",
       "lang": "fr",
       "questions": 10,
       "qr": 1
     },
     {
-      "file": "sets/sprachen/fr-vokabeln-a1.csv",
-      "category": "sprachen",
+      "file": "sets/sprachen/franzoesisch/fr-vokabeln-a1.csv",
+      "category": "sprachen/franzoesisch",
       "name": "Vocabulaire A1",
       "lang": "fr",
       "questions": 10,
       "qr": 1
     },
     {
-      "file": "sets/sprachen/fr-schule.csv",
-      "category": "sprachen",
+      "file": "sets/sprachen/franzoesisch/fr-schule.csv",
+      "category": "sprachen/franzoesisch",
       "name": "École",
       "lang": "fr",
       "questions": 10,

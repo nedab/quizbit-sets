@@ -17,7 +17,8 @@ for path in sorted(glob.glob("sets/**/*.csv", recursive=True)):
     text = open(path, encoding="utf-8").read()
     rel = path.replace("\\", "/")
     parts = rel.split("/")
-    category = parts[1] if len(parts) > 2 else "sonstiges"
+    # category = full subpath without filename, e.g. "sprachen/englisch" (subcategories as folders)
+    category = "/".join(parts[1:-1]) if len(parts) > 2 else "sonstiges"
     sets.append({
         "file": rel,
         "category": category,
