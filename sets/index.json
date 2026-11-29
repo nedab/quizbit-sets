@@ -141,6 +141,14 @@
       "qr": 3
     },
     {
+      "file": "sets/feuerwehr/de-feuerwehr-geraete.csv",
+      "category": "feuerwehr",
+      "name": "Feuerwehr: Geräte & Fahrzeuge (Gerätewart)",
+      "lang": "de",
+      "questions": 21,
+      "qr": 3
+    },
+    {
       "file": "sets/hobbys/de-fussball.csv",
       "category": "hobbys",
       "name": "Fußball",
