@@ -6,6 +6,21 @@
 - `sets/index.json` listet alle Sets – inkl. **Anzahl der QR-Codes**, die das Set für den Offline-Transfer (Handy zu Handy) braucht.
 - In der App: Menü → „🌐 Fragen-Sets online laden“ (nur nach deiner Zustimmung, lädt die Liste von GitHub).
 
+## Dateinamen-Schema (seit 2026-11-29)
+
+```
+<thema>__q<qr>__v<version>__<niveau>.csv
+z. B.  dsgvo__q2__v2__b1.csv      (DSGVO, 2 QR-Codes, Version 2, Niveau B1)
+       vokabeln__q2__v1__a1.csv     (Vokabeln, 2 QR-Codes, Version 1, Niveau A1)
+```
+
+- `thema` – Thema als Slug, **ohne** Sprachpräfix (Sprache/Kategorie steht im Ordner + Index-Feld `lang`)
+- `qN` – Anzahl QR-Codes für Offline-Transfer (wird automatisch berechnet, als Measurement im Namen sichtbar)
+- `vN` – Inhalts-Version: bei jeder inhaltlichen Änderung hochzählen (alte/neue Sets unterscheidbar)
+- `niveau` – A1/A2/B1/B2 (CEFR-artig) bzw. Schulstufe; steht auch als `level` im Index
+
+Die Felder landen automatisch in `sets/index.json` (`version`, `level`, `qr`, `lang`). Alte Namen ohne Suffix bleiben gültig (Defaults v1).
+
 ## Format (CSV)
 
 ```csv
