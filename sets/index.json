@@ -5,6 +5,14 @@
   "note": "Each set = CSV, >=10 questions (more is better for the level system). qr = QR codes needed for offline transfer (QuizBit LZQ protocol).",
   "sets": [
     {
+      "file": "sets/allgemein/de-allgemeinwissen.csv",
+      "category": "allgemein",
+      "name": "Allgemeinwissen",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
       "file": "sets/alltag/de-alltag-erste-hilfe.csv",
       "category": "alltag",
       "name": "Alltag: Erste Hilfe",
@@ -77,17 +85,9 @@
       "qr": 1
     },
     {
-      "file": "sets/allgemein/de-allgemeinwissen.csv",
-      "category": "allgemein",
-      "name": "Deutsch: Allgemeinwissen",
-      "lang": "de",
-      "questions": 10,
-      "qr": 1
-    },
-    {
       "file": "sets/geografie/de-geografie.csv",
       "category": "geografie",
-      "name": "Deutsch: Geografie",
+      "name": "Geografie",
       "lang": "de",
       "questions": 10,
       "qr": 1
@@ -95,23 +95,7 @@
     {
       "file": "sets/geschichte/de-geschichte.csv",
       "category": "geschichte",
-      "name": "Deutsch: Geschichte",
-      "lang": "de",
-      "questions": 10,
-      "qr": 1
-    },
-    {
-      "file": "sets/mathe/de-mathe.csv",
-      "category": "mathe",
-      "name": "Deutsch: Mathe",
-      "lang": "de",
-      "questions": 10,
-      "qr": 1
-    },
-    {
-      "file": "sets/natur/de-natur.csv",
-      "category": "natur",
-      "name": "Deutsch: Naturwissenschaften",
+      "name": "Geschichte",
       "lang": "de",
       "questions": 10,
       "qr": 1
@@ -133,6 +117,14 @@
       "qr": 1
     },
     {
+      "file": "sets/mathe/de-mathe.csv",
+      "category": "mathe",
+      "name": "Mathe",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
       "file": "sets/mathe/de-mathe-geometrie.csv",
       "category": "mathe",
       "name": "Mathe: Geometrie",
@@ -144,6 +136,14 @@
       "file": "sets/mathe/de-mathe-prozent.csv",
       "category": "mathe",
       "name": "Mathe: Prozentrechnung",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/natur/de-natur.csv",
+      "category": "natur",
+      "name": "Naturwissenschaften",
       "lang": "de",
       "questions": 10,
       "qr": 1
@@ -175,7 +175,7 @@
     {
       "file": "sets/sprachen/en-business.csv",
       "category": "sprachen",
-      "name": "English: Business",
+      "name": "Business",
       "lang": "en",
       "questions": 10,
       "qr": 1
@@ -183,7 +183,7 @@
     {
       "file": "sets/alltag/en-alltag.csv",
       "category": "alltag",
-      "name": "English: Everyday Phrases",
+      "name": "Everyday Phrases",
       "lang": "en",
       "questions": 10,
       "qr": 1
@@ -191,7 +191,7 @@
     {
       "file": "sets/sprachen/en-grammatik.csv",
       "category": "sprachen",
-      "name": "English: Grammar Basics",
+      "name": "Grammar Basics",
       "lang": "en",
       "questions": 10,
       "qr": 1
@@ -199,7 +199,7 @@
     {
       "file": "sets/sprachen/en-verben.csv",
       "category": "sprachen",
-      "name": "English: Irregular Verbs",
+      "name": "Irregular Verbs",
       "lang": "en",
       "questions": 10,
       "qr": 1
@@ -207,7 +207,7 @@
     {
       "file": "sets/sprachen/en-telefonieren.csv",
       "category": "sprachen",
-      "name": "English: Phone & Chat",
+      "name": "Phone & Chat",
       "lang": "en",
       "questions": 10,
       "qr": 2
@@ -215,7 +215,7 @@
     {
       "file": "sets/sprachen/en-reisen.csv",
       "category": "sprachen",
-      "name": "English: Travel",
+      "name": "Travel",
       "lang": "en",
       "questions": 10,
       "qr": 1
@@ -223,7 +223,7 @@
     {
       "file": "sets/sprachen/en-landeskunde.csv",
       "category": "sprachen",
-      "name": "English: UK & USA",
+      "name": "UK & USA",
       "lang": "en",
       "questions": 10,
       "qr": 1
@@ -231,7 +231,7 @@
     {
       "file": "sets/sprachen/en-vokabeln.csv",
       "category": "sprachen",
-      "name": "English: Vocabulary DE→EN",
+      "name": "Vocabulary DE→EN",
       "lang": "en",
       "questions": 10,
       "qr": 1
@@ -239,7 +239,7 @@
     {
       "file": "sets/sprachen/fr-alltag.csv",
       "category": "sprachen",
-      "name": "Français: Alltag",
+      "name": "Alltag",
       "lang": "fr",
       "questions": 10,
       "qr": 1
@@ -247,7 +247,7 @@
     {
       "file": "sets/sprachen/fr-vokabeln-a1.csv",
       "category": "sprachen",
-      "name": "Français: Vocabulaire A1",
+      "name": "Vocabulaire A1",
       "lang": "fr",
       "questions": 10,
       "qr": 1
@@ -255,7 +255,7 @@
     {
       "file": "sets/sprachen/fr-schule.csv",
       "category": "sprachen",
-      "name": "Français: École",
+      "name": "École",
       "lang": "fr",
       "questions": 10,
       "qr": 1
@@ -263,15 +263,15 @@
     {
       "file": "sets/daz/uk-daz-essen.csv",
       "category": "daz",
-      "name": "Українська: DaZ A1 – Їжа",
+      "name": "DaZ A1 – Їжа",
       "lang": "uk",
       "questions": 10,
-      "qr": 2
+      "qr": 1
     },
     {
       "file": "sets/daz/uk-daz-vitaannia.csv",
       "category": "daz",
-      "name": "Українська: DaZ A1 – Вітання",
+      "name": "DaZ A1 – Вітання",
       "lang": "uk",
       "questions": 10,
       "qr": 2
@@ -279,7 +279,7 @@
     {
       "file": "sets/daz/uk-daz-weg.csv",
       "category": "daz",
-      "name": "Українська: DaZ A1 – Дорога",
+      "name": "DaZ A1 – Дорога",
       "lang": "uk",
       "questions": 10,
       "qr": 2
@@ -287,7 +287,7 @@
     {
       "file": "sets/daz/uk-daz-einkaufen.csv",
       "category": "daz",
-      "name": "Українська: DaZ A1 – Покупки",
+      "name": "DaZ A1 – Покупки",
       "lang": "uk",
       "questions": 10,
       "qr": 2
@@ -295,7 +295,7 @@
     {
       "file": "sets/daz/uk-daz-schule.csv",
       "category": "daz",
-      "name": "Українська: DaZ A1 – Школа",
+      "name": "DaZ A1 – Школа",
       "lang": "uk",
       "questions": 10,
       "qr": 2
