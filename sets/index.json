@@ -5,11 +5,75 @@
   "note": "Each set = 10 questions, CSV. qr = QR codes needed for offline transfer (QuizBit LZQ protocol).",
   "sets": [
     {
+      "file": "sets/alltag/de-alltag-erste-hilfe.csv",
+      "category": "alltag",
+      "name": "Alltag: Erste Hilfe",
+      "lang": "de",
+      "questions": 10,
+      "qr": 2
+    },
+    {
+      "file": "sets/amateurfunk/de-afu-klasse-e.csv",
+      "category": "amateurfunk",
+      "name": "Amateurfunk Klasse E",
+      "lang": "de",
+      "questions": 10,
+      "qr": 2
+    },
+    {
+      "file": "sets/amateurfunk/de-afu-klasse-n.csv",
+      "category": "amateurfunk",
+      "name": "Amateurfunk Klasse N",
+      "lang": "de",
+      "questions": 10,
+      "qr": 2
+    },
+    {
+      "file": "sets/biologie/de-bio-zelle.csv",
+      "category": "biologie",
+      "name": "Biologie: Die Zelle",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/biologie/de-bio-genetik.csv",
+      "category": "biologie",
+      "name": "Biologie: Genetik",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/chemie/de-chemie-aggregatzustaende.csv",
+      "category": "chemie",
+      "name": "Chemie: Aggregatzustände",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/chemie/de-chemie-periodensystem.csv",
+      "category": "chemie",
+      "name": "Chemie: Periodensystem",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
       "file": "sets/chemie/de-stoechiometrie.csv",
       "category": "chemie",
       "name": "Chemie: Stöchiometrie",
       "lang": "de",
-      "questions": 9,
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/chemie/de-chemie-saeuren-basen.csv",
+      "category": "chemie",
+      "name": "Chemie: Säuren & Basen",
+      "lang": "de",
+      "questions": 10,
       "qr": 1
     },
     {
@@ -53,6 +117,70 @@
       "qr": 1
     },
     {
+      "file": "sets/geschichte/de-geschichte-20jh.csv",
+      "category": "geschichte",
+      "name": "Geschichte: 20. Jahrhundert",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/geschichte/de-geschichte-deutschland.csv",
+      "category": "geschichte",
+      "name": "Geschichte: Deutschland",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/mathe/de-mathe-geometrie.csv",
+      "category": "mathe",
+      "name": "Mathe: Geometrie",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/mathe/de-mathe-prozent.csv",
+      "category": "mathe",
+      "name": "Mathe: Prozentrechnung",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/physik/de-physik-einheiten.csv",
+      "category": "physik",
+      "name": "Physik: Einheiten",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/physik/de-physik-elektrizitaet.csv",
+      "category": "physik",
+      "name": "Physik: Elektrizität",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/physik/de-physik-mechanik.csv",
+      "category": "physik",
+      "name": "Physik: Mechanik",
+      "lang": "de",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/sprachen/en-business.csv",
+      "category": "sprachen",
+      "name": "English: Business",
+      "lang": "en",
+      "questions": 10,
+      "qr": 1
+    },
+    {
       "file": "sets/alltag/en-alltag.csv",
       "category": "alltag",
       "name": "English: Everyday Phrases",
@@ -77,6 +205,22 @@
       "qr": 1
     },
     {
+      "file": "sets/sprachen/en-telefonieren.csv",
+      "category": "sprachen",
+      "name": "English: Phone & Chat",
+      "lang": "en",
+      "questions": 10,
+      "qr": 2
+    },
+    {
+      "file": "sets/sprachen/en-reisen.csv",
+      "category": "sprachen",
+      "name": "English: Travel",
+      "lang": "en",
+      "questions": 10,
+      "qr": 1
+    },
+    {
       "file": "sets/sprachen/en-landeskunde.csv",
       "category": "sprachen",
       "name": "English: UK & USA",
@@ -89,6 +233,30 @@
       "category": "sprachen",
       "name": "English: Vocabulary DE→EN",
       "lang": "en",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/sprachen/fr-alltag.csv",
+      "category": "sprachen",
+      "name": "Français: Alltag",
+      "lang": "fr",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/sprachen/fr-vokabeln-a1.csv",
+      "category": "sprachen",
+      "name": "Français: Vocabulaire A1",
+      "lang": "fr",
+      "questions": 10,
+      "qr": 1
+    },
+    {
+      "file": "sets/sprachen/fr-schule.csv",
+      "category": "sprachen",
+      "name": "Français: École",
+      "lang": "fr",
       "questions": 10,
       "qr": 1
     },
