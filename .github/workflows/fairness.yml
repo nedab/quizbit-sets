@@ -1,0 +1,24 @@
+name: fairness-check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.x" }
+      - run: python3 scripts/check_fairness.py
+      - run: python3 -c "
+          import csv, glob, sys
+          bad = []
+          for f in glob.glob('sets/**/*.csv', recursive=True):
+              rows = [r for r in csv.reader(open(f, encoding='utf-8'), delimiter=';') if r and any(c.strip() for c in r)]
+              if rows[0][:3] != ['Set','Thema','Frage']: bad.append((f,'header')); continue
+              qs = rows[1:]
+              if len(qs) < 10: bad.append((f, f'count={len(qs)}'))
+              for r in qs:
+                  if len(r) < 5 or r[4].strip() not in [o.strip() for o in r[3].split('|')]: bad.append((f, r[2][:40]))
+          if bad:
+              print('INVALID:', bad); sys.exit(1)
+          print('all sets valid')
+          "

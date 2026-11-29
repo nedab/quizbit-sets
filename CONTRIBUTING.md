@@ -23,6 +23,8 @@ Der Index (`sets/index.json`) wird zusätzlich automatisch per CI aktualisiert, 
 ## Regeln
 - Nur eigene Inhalte oder freie Lizenzen (CC BY-SA / gemeinfrei). **Keine urheberrechtlich geschützten Prüfungsfragen kopieren.**
 - Keine Formeln am Zellenanfang (`= + - @`), keine personenbezogenen Daten, keine Links in Fragen.
+- **Fairness-Regel:** Antwortmöglichkeiten sollen **gleich lang/gleich plausibel** sein – nie die längste Option als richtig
+  (sonst ist die Antwort erratbar). `python3 scripts/check_fairness.py` prüft das (CI läuft mit).
 - Niveau A1–B1, alltagsnah – besonders willkommen für DaZ (Geflüchtete/Jugendliche): Einkaufen, Schule, Behörden, Verkehr, Wohnen, Gesundheit.
 - Set-Name **ohne** Sprachpräfix (z. B. „Fußball“, nicht „Deutsch: Fußball“) – Sprache/Kategorie stehen im Index.
 

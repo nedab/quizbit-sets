@@ -5,12 +5,44 @@
   "note": "Each set = CSV, >=10 questions (more is better for the level system). qr = QR codes needed for offline transfer (QuizBit LZQ protocol).",
   "sets": [
     {
+      "file": "sets/berufsschule/baecker__q3__v1__b1.csv",
+      "category": "berufsschule",
+      "name": "Bäcker:in",
+      "lang": "ba",
+      "questions": 20,
+      "qr": 4,
+      "version": 1,
+      "level": "b1"
+    },
+    {
+      "file": "sets/daz/daz-wohnung__q2__v1__a1.csv",
+      "category": "daz",
+      "name": "DaZ A1 – Житло",
+      "lang": "da",
+      "questions": 20,
+      "qr": 2,
+      "version": 1,
+      "level": "a1"
+    },
+    {
+      "file": "sets/daz/daz-gesundheit__q2__v1__a1.csv",
+      "category": "daz",
+      "name": "DaZ A1 – Здоров'я",
+      "lang": "da",
+      "questions": 20,
+      "qr": 2,
+      "version": 1,
+      "level": "a1"
+    },
+    {
       "file": "sets/allgemein/de-allgemeinwissen.csv",
       "category": "allgemein",
       "name": "Allgemeinwissen",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/alltag/de-alltag-erste-hilfe.csv",
@@ -18,7 +50,9 @@
       "name": "Alltag: Erste Hilfe",
       "lang": "de",
       "questions": 10,
-      "qr": 2
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/amateurfunk/de-afu-klasse-e.csv",
@@ -26,7 +60,9 @@
       "name": "Amateurfunk Klasse E",
       "lang": "de",
       "questions": 20,
-      "qr": 2
+      "qr": 3,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/amateurfunk/de-afu-klasse-n.csv",
@@ -34,7 +70,9 @@
       "name": "Amateurfunk Klasse N",
       "lang": "de",
       "questions": 20,
-      "qr": 2
+      "qr": 3,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/hobbys/de-autos.csv",
@@ -42,7 +80,9 @@
       "name": "Autos & Verkehr",
       "lang": "de",
       "questions": 10,
-      "qr": 2
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/alltag/de-babysitting.csv",
@@ -50,7 +90,9 @@
       "name": "Babysitting für Neulinge",
       "lang": "de",
       "questions": 16,
-      "qr": 2
+      "qr": 3,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/hobbys/de-bienen-umwelt.csv",
@@ -58,7 +100,9 @@
       "name": "Bienen & Umwelt",
       "lang": "de",
       "questions": 13,
-      "qr": 2
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/biologie/de-bio-zelle.csv",
@@ -66,7 +110,9 @@
       "name": "Biologie: Die Zelle",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/biologie/de-bio-genetik.csv",
@@ -74,7 +120,9 @@
       "name": "Biologie: Genetik",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/chemie/de-chemie-aggregatzustaende.csv",
@@ -82,7 +130,9 @@
       "name": "Chemie: Aggregatzustände",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/chemie/de-chemie-periodensystem.csv",
@@ -90,7 +140,9 @@
       "name": "Chemie: Periodensystem",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/chemie/de-stoechiometrie.csv",
@@ -98,7 +150,9 @@
       "name": "Chemie: Stöchiometrie",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/chemie/de-chemie-saeuren-basen.csv",
@@ -106,7 +160,9 @@
       "name": "Chemie: Säuren & Basen",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/recht/de-dsgvo.csv",
@@ -114,7 +170,9 @@
       "name": "DSGVO in Deutschland",
       "lang": "de",
       "questions": 16,
-      "qr": 3
+      "qr": 3,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/berufsschule/de-dachdecker.csv",
@@ -122,7 +180,9 @@
       "name": "Dachdecker:in",
       "lang": "de",
       "questions": 21,
-      "qr": 3
+      "qr": 3,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/natur/de-tiere-pflanzen.csv",
@@ -130,7 +190,9 @@
       "name": "Einheimische Tiere & Pflanzen",
       "lang": "de",
       "questions": 16,
-      "qr": 2
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/berufsschule/de-erzieherin.csv",
@@ -138,7 +200,9 @@
       "name": "Erzieherin / Erzieher",
       "lang": "de",
       "questions": 22,
-      "qr": 3
+      "qr": 4,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/feuerwehr/de-feuerwehr-geraete.csv",
@@ -146,7 +210,9 @@
       "name": "Feuerwehr: Geräte & Fahrzeuge (Gerätewart)",
       "lang": "de",
       "questions": 21,
-      "qr": 3
+      "qr": 4,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/hobbys/de-fussball.csv",
@@ -154,7 +220,9 @@
       "name": "Fußball",
       "lang": "de",
       "questions": 10,
-      "qr": 2
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/hobbys/de-fussball-schiedsrichter.csv",
@@ -162,7 +230,9 @@
       "name": "Fußball: Schiedsrichter & Regelkunde",
       "lang": "de",
       "questions": 16,
-      "qr": 2
+      "qr": 3,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/geografie/de-geografie.csv",
@@ -170,7 +240,9 @@
       "name": "Geografie",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/geschichte/de-geschichte.csv",
@@ -178,7 +250,9 @@
       "name": "Geschichte",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/geschichte/de-geschichte-20jh.csv",
@@ -186,7 +260,9 @@
       "name": "Geschichte: 20. Jahrhundert",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/geschichte/de-geschichte-deutschland.csv",
@@ -194,7 +270,9 @@
       "name": "Geschichte: Deutschland",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/berufsschule/de-garten-landschaftsbau.csv",
@@ -202,7 +280,9 @@
       "name": "Gärtner:in GaLaBau",
       "lang": "de",
       "questions": 22,
-      "qr": 3
+      "qr": 3,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/berufsschule/de-kfz-mechaniker.csv",
@@ -210,7 +290,9 @@
       "name": "Kfz-Mechatroniker:in",
       "lang": "de",
       "questions": 21,
-      "qr": 3
+      "qr": 4,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/berufsschule/de-koch.csv",
@@ -218,7 +300,9 @@
       "name": "Koch / Köchin",
       "lang": "de",
       "questions": 22,
-      "qr": 3
+      "qr": 3,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/hobbys/de-kochen.csv",
@@ -226,7 +310,9 @@
       "name": "Kochen & Backen",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/berufsschule/de-landmaschinenmechaniker.csv",
@@ -234,7 +320,9 @@
       "name": "Landmaschinenmechaniker",
       "lang": "de",
       "questions": 22,
-      "qr": 3
+      "qr": 4,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/informatik/de-linux.csv",
@@ -242,7 +330,9 @@
       "name": "Linux",
       "lang": "de",
       "questions": 15,
-      "qr": 2
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/mathe/de-mathe.csv",
@@ -250,7 +340,9 @@
       "name": "Mathe",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/mathe/de-mathe-geometrie.csv",
@@ -258,7 +350,9 @@
       "name": "Mathe: Geometrie",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/mathe/de-mathe-prozent.csv",
@@ -266,7 +360,9 @@
       "name": "Mathe: Prozentrechnung",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/hobbys/de-musik.csv",
@@ -274,7 +370,9 @@
       "name": "Musik",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/natur/de-natur.csv",
@@ -282,7 +380,9 @@
       "name": "Naturwissenschaften",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/physik/de-physik-einheiten.csv",
@@ -290,7 +390,9 @@
       "name": "Physik: Einheiten",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/physik/de-physik-elektrizitaet.csv",
@@ -298,7 +400,9 @@
       "name": "Physik: Elektrizität",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/physik/de-physik-mechanik.csv",
@@ -306,7 +410,9 @@
       "name": "Physik: Mechanik",
       "lang": "de",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/informatik/de-programmierung.csv",
@@ -314,7 +420,9 @@
       "name": "Programmierung: Grundlagen (alle Sprachen)",
       "lang": "de",
       "questions": 16,
-      "qr": 2
+      "qr": 3,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/hobbys/de-reisen.csv",
@@ -322,7 +430,9 @@
       "name": "Reisen",
       "lang": "de",
       "questions": 10,
-      "qr": 2
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/hobbys/de-videospiele.csv",
@@ -330,7 +440,9 @@
       "name": "Videospiele",
       "lang": "de",
       "questions": 10,
-      "qr": 2
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/berufsschule/de-zimmermann.csv",
@@ -338,7 +450,19 @@
       "name": "Zimmerer / Zimmerin",
       "lang": "de",
       "questions": 22,
-      "qr": 2
+      "qr": 3,
+      "version": 1,
+      "level": null
+    },
+    {
+      "file": "sets/berufsschule/elektroniker__q3__v1__b1.csv",
+      "category": "berufsschule",
+      "name": "Elektroniker:in",
+      "lang": "el",
+      "questions": 20,
+      "qr": 3,
+      "version": 1,
+      "level": "b1"
     },
     {
       "file": "sets/sprachen/englisch/en-business.csv",
@@ -346,7 +470,9 @@
       "name": "Business",
       "lang": "en",
       "questions": 10,
-      "qr": 1
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/alltag/en-alltag.csv",
@@ -354,7 +480,9 @@
       "name": "Everyday Phrases",
       "lang": "en",
       "questions": 10,
-      "qr": 1
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/sprachen/englisch/en-grammatik.csv",
@@ -362,7 +490,9 @@
       "name": "Grammar Basics",
       "lang": "en",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/sprachen/englisch/en-verben.csv",
@@ -370,7 +500,9 @@
       "name": "Irregular Verbs",
       "lang": "en",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/sprachen/englisch/en-telefonieren.csv",
@@ -378,7 +510,9 @@
       "name": "Phone & Chat",
       "lang": "en",
       "questions": 10,
-      "qr": 2
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/sprachen/englisch/en-reisen.csv",
@@ -386,7 +520,9 @@
       "name": "Travel",
       "lang": "en",
       "questions": 10,
-      "qr": 1
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/sprachen/englisch/en-landeskunde.csv",
@@ -394,7 +530,9 @@
       "name": "UK & USA",
       "lang": "en",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/sprachen/englisch/en-vokabeln.csv",
@@ -402,7 +540,9 @@
       "name": "Vocabulary DE→EN",
       "lang": "en",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/sprachen/franzoesisch/fr-alltag.csv",
@@ -410,7 +550,19 @@
       "name": "Alltag",
       "lang": "fr",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
+    },
+    {
+      "file": "sets/berufsschule/friseur__q3__v1__b1.csv",
+      "category": "berufsschule",
+      "name": "Friseur:in",
+      "lang": "fr",
+      "questions": 20,
+      "qr": 3,
+      "version": 1,
+      "level": "b1"
     },
     {
       "file": "sets/sprachen/franzoesisch/fr-vokabeln-a1.csv",
@@ -418,7 +570,9 @@
       "name": "Vocabulaire A1",
       "lang": "fr",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/sprachen/franzoesisch/fr-schule.csv",
@@ -426,7 +580,39 @@
       "name": "École",
       "lang": "fr",
       "questions": 10,
-      "qr": 1
+      "qr": 1,
+      "version": 1,
+      "level": null
+    },
+    {
+      "file": "sets/informatik/git__q3__v1__b1.csv",
+      "category": "informatik",
+      "name": "Git & GitHub",
+      "lang": "gi",
+      "questions": 20,
+      "qr": 4,
+      "version": 1,
+      "level": "b1"
+    },
+    {
+      "file": "sets/informatik/netzwerke__q3__v1__b1.csv",
+      "category": "informatik",
+      "name": "Netzwerk-Grundlagen",
+      "lang": "ne",
+      "questions": 20,
+      "qr": 3,
+      "version": 1,
+      "level": "b1"
+    },
+    {
+      "file": "sets/berufsschule/pflege__q3__v1__b1.csv",
+      "category": "berufsschule",
+      "name": "Pflegefachkraft",
+      "lang": "pf",
+      "questions": 20,
+      "qr": 4,
+      "version": 1,
+      "level": "b1"
     },
     {
       "file": "sets/daz/uk-daz-essen.csv",
@@ -434,7 +620,9 @@
       "name": "DaZ A1 – Їжа",
       "lang": "uk",
       "questions": 10,
-      "qr": 1
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/daz/uk-daz-vitaannia.csv",
@@ -442,7 +630,9 @@
       "name": "DaZ A1 – Вітання",
       "lang": "uk",
       "questions": 10,
-      "qr": 2
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/daz/uk-daz-weg.csv",
@@ -450,7 +640,9 @@
       "name": "DaZ A1 – Дорога",
       "lang": "uk",
       "questions": 10,
-      "qr": 2
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/daz/uk-daz-einkaufen.csv",
@@ -458,7 +650,9 @@
       "name": "DaZ A1 – Покупки",
       "lang": "uk",
       "questions": 10,
-      "qr": 2
+      "qr": 2,
+      "version": 1,
+      "level": null
     },
     {
       "file": "sets/daz/uk-daz-schule.csv",
@@ -466,7 +660,19 @@
       "name": "DaZ A1 – Школа",
       "lang": "uk",
       "questions": 10,
-      "qr": 2
+      "qr": 2,
+      "version": 1,
+      "level": null
+    },
+    {
+      "file": "sets/sprachen/vokabeln__q2__v1__a1.csv",
+      "category": "sprachen",
+      "name": "Vocabulario A1",
+      "lang": "vo",
+      "questions": 20,
+      "qr": 2,
+      "version": 1,
+      "level": "a1"
     }
   ]
 }

@@ -19,14 +19,20 @@ for path in sorted(glob.glob("sets/**/*.csv", recursive=True)):
     parts = rel.split("/")
     # category = full subpath without filename, e.g. "sprachen/englisch" (subcategories as folders)
     category = "/".join(parts[1:-1]) if len(parts) > 2 else "sonstiges"
-    sets.append({
+    import re as _re
+    base = os.path.basename(path)
+    m = _re.match(r"^(?P<slug>.+)__q(?P<q>\d+)__v(?P<v>\d+)__(?P<lvl>[a-z0-9]+)\.csv$", base)
+    entry = {
         "file": rel,
         "category": category,
         "name": rows[1][0] if len(rows) > 1 else path,
-        "lang": os.path.basename(path)[:2],
+        "lang": base[:2],
         "questions": len(questions),
         "qr": qr_count(text),
-    })
+        "version": int(m.group("v")) if m else 1,
+        "level": m.group("lvl") if m else None,
+    }
+    sets.append(entry)
 
 meta = {
     "app": "QuizBit",
