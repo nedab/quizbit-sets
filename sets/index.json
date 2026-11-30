@@ -280,7 +280,7 @@
       "name": "Quiz: Essen & Food (DE)",
       "lang": "es",
       "questions": 56,
-      "qr": 5,
+      "qr": 6,
       "version": 1,
       "level": "a2"
     },
@@ -290,7 +290,7 @@
       "name": "Quiz: Essen & Food (EN)",
       "lang": "es",
       "questions": 56,
-      "qr": 5,
+      "qr": 7,
       "version": 1,
       "level": "a2"
     },
@@ -310,7 +310,7 @@
       "name": "Quiz: Filme & Kino (DE)",
       "lang": "fi",
       "questions": 51,
-      "qr": 5,
+      "qr": 6,
       "version": 1,
       "level": "a2"
     },
@@ -320,7 +320,7 @@
       "name": "Quiz: Filme & Kino (EN)",
       "lang": "fi",
       "questions": 51,
-      "qr": 5,
+      "qr": 6,
       "version": 1,
       "level": "a2"
     },
@@ -360,7 +360,7 @@
       "name": "Quiz: Fußball WM & EM (DE)",
       "lang": "fu",
       "questions": 58,
-      "qr": 5,
+      "qr": 6,
       "version": 1,
       "level": "a2"
     },
@@ -370,7 +370,7 @@
       "name": "Quiz: Fußball WM & EM (EN)",
       "lang": "fu",
       "questions": 58,
-      "qr": 5,
+      "qr": 6,
       "version": 1,
       "level": "a2"
     },
@@ -540,7 +540,7 @@
       "name": "Quiz: Marken & Logos (DE)",
       "lang": "ma",
       "questions": 51,
-      "qr": 4,
+      "qr": 5,
       "version": 1,
       "level": "a2"
     },
@@ -550,7 +550,7 @@
       "name": "Quiz: Marken & Logos (EN)",
       "lang": "ma",
       "questions": 51,
-      "qr": 4,
+      "qr": 5,
       "version": 1,
       "level": "a2"
     },
@@ -560,7 +560,7 @@
       "name": "Quiz: Internet & Memes (DE)",
       "lang": "me",
       "questions": 55,
-      "qr": 4,
+      "qr": 5,
       "version": 1,
       "level": "a2"
     },
@@ -570,7 +570,7 @@
       "name": "Quiz: Internet & Memes (EN)",
       "lang": "me",
       "questions": 55,
-      "qr": 4,
+      "qr": 5,
       "version": 1,
       "level": "a2"
     },
@@ -580,7 +580,7 @@
       "name": "Music quiz 2010s (EN)",
       "lang": "mu",
       "questions": 55,
-      "qr": 4,
+      "qr": 5,
       "version": 1,
       "level": "b1"
     },
@@ -610,7 +610,7 @@
       "name": "Musik-Quiz 2000er (DE)",
       "lang": "mu",
       "questions": 50,
-      "qr": 3,
+      "qr": 4,
       "version": 1,
       "level": "b1"
     },
@@ -620,7 +620,7 @@
       "name": "Musik-Quiz 2000er (EN)",
       "lang": "mu",
       "questions": 50,
-      "qr": 3,
+      "qr": 4,
       "version": 1,
       "level": "b1"
     },
@@ -630,7 +630,7 @@
       "name": "Musik-Quiz 2010er (DE)",
       "lang": "mu",
       "questions": 55,
-      "qr": 4,
+      "qr": 5,
       "version": 1,
       "level": "b1"
     },
@@ -650,7 +650,7 @@
       "name": "Musik-Quiz 70er (DE)",
       "lang": "mu",
       "questions": 52,
-      "qr": 4,
+      "qr": 5,
       "version": 1,
       "level": "b1"
     },
@@ -670,7 +670,7 @@
       "name": "Musik-Quiz 80er (DE)",
       "lang": "mu",
       "questions": 55,
-      "qr": 4,
+      "qr": 5,
       "version": 1,
       "level": "b1"
     },
@@ -680,7 +680,7 @@
       "name": "Musik-Quiz 80er (EN)",
       "lang": "mu",
       "questions": 55,
-      "qr": 4,
+      "qr": 5,
       "version": 1,
       "level": "b1"
     },
