@@ -275,23 +275,23 @@
       "level": "b1"
     },
     {
-      "file": "sets/fun/essen-de__q5__v2__a2.csv",
+      "file": "sets/fun/essen-de__q5__v3__a2.csv",
       "category": "fun",
       "name": "Quiz: Essen & Food (DE)",
       "lang": "es",
       "questions": 56,
-      "qr": 6,
-      "version": 2,
+      "qr": 7,
+      "version": 3,
       "level": "a2"
     },
     {
-      "file": "sets/fun/essen-en__q5__v2__a2.csv",
+      "file": "sets/fun/essen-en__q5__v3__a2.csv",
       "category": "fun",
       "name": "Quiz: Essen & Food (EN)",
       "lang": "es",
       "questions": 56,
-      "qr": 7,
-      "version": 2,
+      "qr": 6,
+      "version": 3,
       "level": "a2"
     },
     {
@@ -305,23 +305,23 @@
       "level": "b1"
     },
     {
-      "file": "sets/fun/filme-de__q5__v2__a2.csv",
+      "file": "sets/fun/filme-de__q5__v3__a2.csv",
       "category": "fun",
       "name": "Quiz: Filme & Kino (DE)",
       "lang": "fi",
       "questions": 51,
       "qr": 6,
-      "version": 2,
+      "version": 3,
       "level": "a2"
     },
     {
-      "file": "sets/fun/filme-en__q5__v2__a2.csv",
+      "file": "sets/fun/filme-en__q5__v3__a2.csv",
       "category": "fun",
       "name": "Quiz: Filme & Kino (EN)",
       "lang": "fi",
       "questions": 51,
       "qr": 6,
-      "version": 2,
+      "version": 3,
       "level": "a2"
     },
     {
@@ -355,23 +355,23 @@
       "level": "a2"
     },
     {
-      "file": "sets/fun/fussball-de__q5__v2__a2.csv",
+      "file": "sets/fun/fussball-de__q5__v3__a2.csv",
       "category": "fun",
       "name": "Quiz: Fußball WM & EM (DE)",
       "lang": "fu",
       "questions": 58,
       "qr": 6,
-      "version": 2,
+      "version": 3,
       "level": "a2"
     },
     {
-      "file": "sets/fun/fussball-en__q5__v2__a2.csv",
+      "file": "sets/fun/fussball-en__q5__v3__a2.csv",
       "category": "fun",
       "name": "Quiz: Fußball WM & EM (EN)",
       "lang": "fu",
       "questions": 58,
       "qr": 6,
-      "version": 2,
+      "version": 3,
       "level": "a2"
     },
     {
@@ -535,64 +535,44 @@
       "level": "a2"
     },
     {
-      "file": "sets/fun/marken-de__q4__v2__a2.csv",
+      "file": "sets/fun/marken-de__q5__v3__a2.csv",
       "category": "fun",
       "name": "Quiz: Marken & Logos (DE)",
       "lang": "ma",
       "questions": 51,
       "qr": 5,
-      "version": 2,
+      "version": 3,
       "level": "a2"
     },
     {
-      "file": "sets/fun/marken-en__q4__v2__a2.csv",
+      "file": "sets/fun/marken-en__q5__v3__a2.csv",
       "category": "fun",
       "name": "Quiz: Marken & Logos (EN)",
       "lang": "ma",
       "questions": 51,
       "qr": 5,
-      "version": 2,
+      "version": 3,
       "level": "a2"
     },
     {
-      "file": "sets/fun/memes-de__q4__v2__a2.csv",
+      "file": "sets/fun/memes-de__q4__v3__a2.csv",
       "category": "fun",
       "name": "Quiz: Internet & Memes (DE)",
       "lang": "me",
       "questions": 55,
       "qr": 5,
-      "version": 2,
+      "version": 3,
       "level": "a2"
     },
     {
-      "file": "sets/fun/memes-en__q4__v2__a2.csv",
+      "file": "sets/fun/memes-en__q4__v3__a2.csv",
       "category": "fun",
       "name": "Quiz: Internet & Memes (EN)",
       "lang": "me",
       "questions": 55,
       "qr": 5,
-      "version": 2,
+      "version": 3,
       "level": "a2"
-    },
-    {
-      "file": "sets/fun/musik-2010er-en__q4__v2__b1.csv",
-      "category": "fun",
-      "name": "Music quiz 2010s (EN)",
-      "lang": "mu",
-      "questions": 55,
-      "qr": 5,
-      "version": 2,
-      "level": "b1"
-    },
-    {
-      "file": "sets/fun/musik-2020er-en__q4__v1__b1.csv",
-      "category": "fun",
-      "name": "Music quiz 2020s (EN)",
-      "lang": "mu",
-      "questions": 52,
-      "qr": 5,
-      "version": 1,
-      "level": "b1"
     },
     {
       "file": "sets/hobbys/musik__q2__v2__a2.csv",
@@ -625,23 +605,43 @@
       "level": "b1"
     },
     {
-      "file": "sets/fun/musik-2010er-de__q4__v2__b1.csv",
+      "file": "sets/fun/musik-2010er-de__q6__v3__b1.csv",
       "category": "fun",
       "name": "Musik-Quiz 2010er (DE)",
       "lang": "mu",
-      "questions": 55,
-      "qr": 5,
-      "version": 2,
+      "questions": 80,
+      "qr": 6,
+      "version": 3,
       "level": "b1"
     },
     {
-      "file": "sets/fun/musik-2020er-de__q4__v1__b1.csv",
+      "file": "sets/fun/musik-2010er-en__q6__v3__b1.csv",
+      "category": "fun",
+      "name": "Musik-Quiz 2010er (EN)",
+      "lang": "mu",
+      "questions": 80,
+      "qr": 6,
+      "version": 3,
+      "level": "b1"
+    },
+    {
+      "file": "sets/fun/musik-2020er-de__q5__v3__b1.csv",
       "category": "fun",
       "name": "Musik-Quiz 2020er (DE)",
       "lang": "mu",
-      "questions": 52,
-      "qr": 5,
-      "version": 1,
+      "questions": 61,
+      "qr": 6,
+      "version": 3,
+      "level": "b1"
+    },
+    {
+      "file": "sets/fun/musik-2020er-en__q5__v3__b1.csv",
+      "category": "fun",
+      "name": "Musik-Quiz 2020er (EN)",
+      "lang": "mu",
+      "questions": 61,
+      "qr": 6,
+      "version": 3,
       "level": "b1"
     },
     {
@@ -725,13 +725,13 @@
       "level": "b1"
     },
     {
-      "file": "sets/berufsschule/pflege__q4__v2__b1.csv",
+      "file": "sets/berufsschule/pflege__q4__v3__b1.csv",
       "category": "berufsschule",
       "name": "Pflegefachkraft",
       "lang": "pf",
       "questions": 20,
       "qr": 4,
-      "version": 2,
+      "version": 3,
       "level": "b1"
     },
     {
@@ -805,23 +805,23 @@
       "level": "a1"
     },
     {
-      "file": "sets/fun/serien-de__q4__v2__a2.csv",
+      "file": "sets/fun/serien-de__q4__v3__a2.csv",
       "category": "fun",
       "name": "Quiz: Serien (Star Trek, Friends, Simpsons, Futurama) (DE)",
       "lang": "se",
       "questions": 50,
       "qr": 5,
-      "version": 2,
+      "version": 3,
       "level": "a2"
     },
     {
-      "file": "sets/fun/serien-en__q4__v2__a2.csv",
+      "file": "sets/fun/serien-en__q4__v3__a2.csv",
       "category": "fun",
       "name": "Quiz: Serien (Star Trek, Friends, Simpsons, Futurama) (EN)",
       "lang": "se",
       "questions": 50,
       "qr": 5,
-      "version": 2,
+      "version": 3,
       "level": "a2"
     },
     {
