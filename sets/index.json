@@ -275,23 +275,23 @@
       "level": "b1"
     },
     {
-      "file": "sets/fun/essen-de__q5__v1__a2.csv",
+      "file": "sets/fun/essen-de__q5__v2__a2.csv",
       "category": "fun",
       "name": "Quiz: Essen & Food (DE)",
       "lang": "es",
       "questions": 56,
       "qr": 6,
-      "version": 1,
+      "version": 2,
       "level": "a2"
     },
     {
-      "file": "sets/fun/essen-en__q5__v1__a2.csv",
+      "file": "sets/fun/essen-en__q5__v2__a2.csv",
       "category": "fun",
       "name": "Quiz: Essen & Food (EN)",
       "lang": "es",
       "questions": 56,
       "qr": 7,
-      "version": 1,
+      "version": 2,
       "level": "a2"
     },
     {
