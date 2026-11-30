@@ -2,7 +2,7 @@ name: update-index
 on:
   push:
     branches: [main]
-    paths: ["sets/*.csv"]
+    paths: ["sets/**/*.csv", "sets/index.json", "scripts/update-index.py"]
 jobs:
   update:
     runs-on: ubuntu-latest
