@@ -475,6 +475,26 @@
       "level": "a2"
     },
     {
+      "file": "sets/fun/musik-2010er-en__q4__v1__b1.csv",
+      "category": "fun",
+      "name": "Music quiz 2010s (EN)",
+      "lang": "mu",
+      "questions": 55,
+      "qr": 4,
+      "version": 1,
+      "level": "b1"
+    },
+    {
+      "file": "sets/fun/musik-2020er-en__q4__v1__b1.csv",
+      "category": "fun",
+      "name": "Music quiz 2020s (EN)",
+      "lang": "mu",
+      "questions": 52,
+      "qr": 5,
+      "version": 1,
+      "level": "b1"
+    },
+    {
       "file": "sets/hobbys/musik__q2__v2__a2.csv",
       "category": "hobbys",
       "name": "Musik",
@@ -485,8 +505,8 @@
       "level": "a2"
     },
     {
-      "file": "sets/hobbys/musik-2000er-de__q3__v1__b1.csv",
-      "category": "hobbys",
+      "file": "sets/fun/musik-2000er-de__q3__v1__b1.csv",
+      "category": "fun",
       "name": "Musik-Quiz 2000er (DE)",
       "lang": "mu",
       "questions": 50,
@@ -495,8 +515,8 @@
       "level": "b1"
     },
     {
-      "file": "sets/hobbys/musik-2000er-en__q3__v1__b1.csv",
-      "category": "hobbys",
+      "file": "sets/fun/musik-2000er-en__q3__v1__b1.csv",
+      "category": "fun",
       "name": "Musik-Quiz 2000er (EN)",
       "lang": "mu",
       "questions": 50,
@@ -505,8 +525,28 @@
       "level": "b1"
     },
     {
-      "file": "sets/hobbys/musik-70er-de__q4__v1__b1.csv",
-      "category": "hobbys",
+      "file": "sets/fun/musik-2010er-de__q4__v1__b1.csv",
+      "category": "fun",
+      "name": "Musik-Quiz 2010er (DE)",
+      "lang": "mu",
+      "questions": 55,
+      "qr": 4,
+      "version": 1,
+      "level": "b1"
+    },
+    {
+      "file": "sets/fun/musik-2020er-de__q4__v1__b1.csv",
+      "category": "fun",
+      "name": "Musik-Quiz 2020er (DE)",
+      "lang": "mu",
+      "questions": 52,
+      "qr": 4,
+      "version": 1,
+      "level": "b1"
+    },
+    {
+      "file": "sets/fun/musik-70er-de__q4__v1__b1.csv",
+      "category": "fun",
       "name": "Musik-Quiz 70er (DE)",
       "lang": "mu",
       "questions": 52,
@@ -515,8 +555,8 @@
       "level": "b1"
     },
     {
-      "file": "sets/hobbys/musik-70er-en__q4__v1__b1.csv",
-      "category": "hobbys",
+      "file": "sets/fun/musik-70er-en__q4__v1__b1.csv",
+      "category": "fun",
       "name": "Musik-Quiz 70er (EN)",
       "lang": "mu",
       "questions": 52,
@@ -525,8 +565,8 @@
       "level": "b1"
     },
     {
-      "file": "sets/hobbys/musik-80er-de__q4__v1__b1.csv",
-      "category": "hobbys",
+      "file": "sets/fun/musik-80er-de__q4__v1__b1.csv",
+      "category": "fun",
       "name": "Musik-Quiz 80er (DE)",
       "lang": "mu",
       "questions": 55,
@@ -535,8 +575,8 @@
       "level": "b1"
     },
     {
-      "file": "sets/hobbys/musik-80er-en__q4__v1__b1.csv",
-      "category": "hobbys",
+      "file": "sets/fun/musik-80er-en__q4__v1__b1.csv",
+      "category": "fun",
       "name": "Musik-Quiz 80er (EN)",
       "lang": "mu",
       "questions": 55,
@@ -545,8 +585,8 @@
       "level": "b1"
     },
     {
-      "file": "sets/hobbys/musik-90er-de__q4__v1__b1.csv",
-      "category": "hobbys",
+      "file": "sets/fun/musik-90er-de__q4__v1__b1.csv",
+      "category": "fun",
       "name": "Musik-Quiz 90er (DE)",
       "lang": "mu",
       "questions": 56,
@@ -555,8 +595,8 @@
       "level": "b1"
     },
     {
-      "file": "sets/hobbys/musik-90er-en__q4__v1__b1.csv",
-      "category": "hobbys",
+      "file": "sets/fun/musik-90er-en__q4__v1__b1.csv",
+      "category": "fun",
       "name": "Musik-Quiz 90er (EN)",
       "lang": "mu",
       "questions": 56,
