@@ -305,23 +305,23 @@
       "level": "b1"
     },
     {
-      "file": "sets/fun/filme-de__q5__v1__a2.csv",
+      "file": "sets/fun/filme-de__q5__v2__a2.csv",
       "category": "fun",
       "name": "Quiz: Filme & Kino (DE)",
       "lang": "fi",
       "questions": 51,
       "qr": 6,
-      "version": 1,
+      "version": 2,
       "level": "a2"
     },
     {
-      "file": "sets/fun/filme-en__q5__v1__a2.csv",
+      "file": "sets/fun/filme-en__q5__v2__a2.csv",
       "category": "fun",
       "name": "Quiz: Filme & Kino (EN)",
       "lang": "fi",
       "questions": 51,
       "qr": 6,
-      "version": 1,
+      "version": 2,
       "level": "a2"
     },
     {
@@ -535,23 +535,23 @@
       "level": "a2"
     },
     {
-      "file": "sets/fun/marken-de__q4__v1__a2.csv",
+      "file": "sets/fun/marken-de__q4__v2__a2.csv",
       "category": "fun",
       "name": "Quiz: Marken & Logos (DE)",
       "lang": "ma",
       "questions": 51,
       "qr": 5,
-      "version": 1,
+      "version": 2,
       "level": "a2"
     },
     {
-      "file": "sets/fun/marken-en__q4__v1__a2.csv",
+      "file": "sets/fun/marken-en__q4__v2__a2.csv",
       "category": "fun",
       "name": "Quiz: Marken & Logos (EN)",
       "lang": "ma",
       "questions": 51,
       "qr": 5,
-      "version": 1,
+      "version": 2,
       "level": "a2"
     },
     {
@@ -805,33 +805,33 @@
       "level": "a1"
     },
     {
-      "file": "sets/fun/serien-de__q4__v1__a2.csv",
+      "file": "sets/fun/serien-de__q4__v2__a2.csv",
       "category": "fun",
       "name": "Quiz: Serien (Star Trek, Friends, Simpsons, Futurama) (DE)",
       "lang": "se",
       "questions": 50,
       "qr": 5,
-      "version": 1,
+      "version": 2,
       "level": "a2"
     },
     {
-      "file": "sets/fun/serien-en__q4__v1__a2.csv",
+      "file": "sets/fun/serien-en__q4__v2__a2.csv",
       "category": "fun",
       "name": "Quiz: Serien (Star Trek, Friends, Simpsons, Futurama) (EN)",
       "lang": "se",
       "questions": 50,
       "qr": 5,
-      "version": 1,
+      "version": 2,
       "level": "a2"
     },
     {
-      "file": "sets/sprachen/franzoesisch/smalltalk__q2__v1__a1.csv",
+      "file": "sets/sprachen/franzoesisch/smalltalk__q2__v2__a1.csv",
       "category": "sprachen/franzoesisch",
       "name": "Français: Smalltalk",
       "lang": "sm",
       "questions": 10,
       "qr": 1,
-      "version": 1,
+      "version": 2,
       "level": "a1"
     },
     {
