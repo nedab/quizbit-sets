@@ -485,6 +485,86 @@
       "level": "a2"
     },
     {
+      "file": "sets/hobbys/musik-2000er-de__q3__v1__b1.csv",
+      "category": "hobbys",
+      "name": "Musik-Quiz 2000er (DE)",
+      "lang": "mu",
+      "questions": 50,
+      "qr": 3,
+      "version": 1,
+      "level": "b1"
+    },
+    {
+      "file": "sets/hobbys/musik-2000er-en__q3__v1__b1.csv",
+      "category": "hobbys",
+      "name": "Musik-Quiz 2000er (EN)",
+      "lang": "mu",
+      "questions": 50,
+      "qr": 3,
+      "version": 1,
+      "level": "b1"
+    },
+    {
+      "file": "sets/hobbys/musik-70er-de__q4__v1__b1.csv",
+      "category": "hobbys",
+      "name": "Musik-Quiz 70er (DE)",
+      "lang": "mu",
+      "questions": 52,
+      "qr": 4,
+      "version": 1,
+      "level": "b1"
+    },
+    {
+      "file": "sets/hobbys/musik-70er-en__q4__v1__b1.csv",
+      "category": "hobbys",
+      "name": "Musik-Quiz 70er (EN)",
+      "lang": "mu",
+      "questions": 52,
+      "qr": 4,
+      "version": 1,
+      "level": "b1"
+    },
+    {
+      "file": "sets/hobbys/musik-80er-de__q4__v1__b1.csv",
+      "category": "hobbys",
+      "name": "Musik-Quiz 80er (DE)",
+      "lang": "mu",
+      "questions": 55,
+      "qr": 4,
+      "version": 1,
+      "level": "b1"
+    },
+    {
+      "file": "sets/hobbys/musik-80er-en__q4__v1__b1.csv",
+      "category": "hobbys",
+      "name": "Musik-Quiz 80er (EN)",
+      "lang": "mu",
+      "questions": 55,
+      "qr": 4,
+      "version": 1,
+      "level": "b1"
+    },
+    {
+      "file": "sets/hobbys/musik-90er-de__q4__v1__b1.csv",
+      "category": "hobbys",
+      "name": "Musik-Quiz 90er (DE)",
+      "lang": "mu",
+      "questions": 56,
+      "qr": 4,
+      "version": 1,
+      "level": "b1"
+    },
+    {
+      "file": "sets/hobbys/musik-90er-en__q4__v1__b1.csv",
+      "category": "hobbys",
+      "name": "Musik-Quiz 90er (EN)",
+      "lang": "mu",
+      "questions": 56,
+      "qr": 4,
+      "version": 1,
+      "level": "b1"
+    },
+    {
       "file": "sets/natur/natur__q1__v2__a2.csv",
       "category": "natur",
       "name": "Naturwissenschaften",
@@ -585,6 +665,16 @@
       "level": "a1"
     },
     {
+      "file": "sets/sprachen/franzoesisch/smalltalk__q2__v1__a1.csv",
+      "category": "sprachen/franzoesisch",
+      "name": "Français: Smalltalk",
+      "lang": "sm",
+      "questions": 10,
+      "qr": 1,
+      "version": 1,
+      "level": "a1"
+    },
+    {
       "file": "sets/chemie/stoechiometrie__q1__v1__b1.csv",
       "category": "chemie",
       "name": "Chemie: Stöchiometrie",
@@ -632,6 +722,16 @@
       "questions": 10,
       "qr": 2,
       "version": 2,
+      "level": "a2"
+    },
+    {
+      "file": "sets/sprachen/franzoesisch/vokabeln-a2__q2__v1__a2.csv",
+      "category": "sprachen/franzoesisch",
+      "name": "Français A2",
+      "lang": "vo",
+      "questions": 10,
+      "qr": 1,
+      "version": 1,
       "level": "a2"
     },
     {
